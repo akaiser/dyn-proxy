@@ -33,10 +33,12 @@ ansible-playbook dyn_proxy.yml --tags deploy --check
 
 ## Routing Setup
 
+The routing (and the certificate) is handled by Caddy via [Horst Infra](https://github.com/akaiser/horst_infra/).
+
 ```mermaid
 flowchart TD
     2ohm.de --> A
-    A{Apache: 80/443}
+    A{Caddy: 80/443}
     B[dyn_proxy: 6220<br><br>src: /opt/dev/dyn_proxy]
     A -->|/proxy| B
 ```

@@ -14,6 +14,8 @@ java -jar target/dyn-proxy-1.0.0-SNAPSHOT-jar-with-dependencies.jar
 java -jar -Dproxy_port=8080 target/dyn-proxy-1.0.0-SNAPSHOT-jar-with-dependencies.jar 
 ```
 
+It only listens on `127.0.0.1` (only reachable from the same machine, e.g. from a reverse proxy in front of it).
+
 ### Test locally
 
 ```

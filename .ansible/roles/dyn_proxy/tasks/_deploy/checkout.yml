@@ -6,3 +6,7 @@
     dest: '{{ dyn_proxy.app.dir }}'
     version: main
     depth: 1
+    # The server only builds what is on main: whatever differs locally (e.g.
+    # after a rewritten main, which the shallow clone can not fast forward)
+    # is replaced by it.
+    force: true
